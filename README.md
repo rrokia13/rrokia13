@@ -1,5 +1,5 @@
-I LOVE YOU [Ash](https://github.com/IamwhatIhate)
-💙♡ ! . CHUDS BEWARE: !!!!!
+I LOVE YOU [Ashie](https://github.com/IamwhatIhate)
+💙♡ ! . CHUDS THAT MAKE MY LIFE BETTER BEWARE: !!!!! 
 [draco](https://github.com/Draco-Marco?tab=following) 
 [Cherrie](https://github.com/CherrieJam)
 [Star](https://github.com/CosmeticStar)
@@ -8,6 +8,5 @@ I LOVE YOU [Ash](https://github.com/IamwhatIhate)
 [Rumia](https://github.com/forgedshadows)
 [Mark](https://github.com/mymetamy)
 [Majin](https://github.com/HEDGYMAJIN)
-[Lord X](https://github.com/LordXtism)
 [Jay](https://github.com/JaysonCalix)
 [Solar](https://github.com/Birdooso)
