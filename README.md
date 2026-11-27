@@ -21,6 +21,8 @@ I'M IN A LOTT current mains are MCYT › SONIC.EXE › SONIC / i also like CRK a
 ＦＡＶ ＣＨＡＲＡＣＴＥＲＳ ! 
 FROM STH: i love Amy rose / Sally / kitsunami / any amy variant from the comics / jewel and others!and i love all ships idrc!.
 
+FROM EXE: Faker / poison / sink ! and many others i can't remember anything rn (I DO NOT SUPPORT MICHI!)-
+
 FROM MCYT: EGGCHAN!! / flamefrags / squiddo / wifies / zachobuilds / lomedy / and any other arg creators i LOVE args! 
 
 ִֶָ𓂃 ࣪˖ ִֶָ🐇་༘࿐.
