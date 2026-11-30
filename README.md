@@ -21,9 +21,9 @@ current mains are MCYT › SONIC.EXE › SONIC / i also like CRK and genshin imp
 ＦＡＶ ＣＨＡＲＡＣＴＥＲＳ ! 
 FROM STH: Amy rose / Sally / kitsunami / any amy variant from the comics / jewel and others! and i love all ships idrc.
 
-FROM EXE: Faker / poison / sink ! and many others i can't remember anything rn (I DO NOT SUPPORT MICHI)-
+FROM EXE: Faker / poison / sink / and many others (I DO NOT SUPPORT MICHI)-
 
-FROM MCYT: EGGCHAN / flamefrags / squiddo / wifies / zachobuilds / lomedy / and any other arg creators i LOVE args! 
+FROM MCYT: Eggchan / flamefrags / squiddo / wifies / zachobuilds / lomedy / and any other arg creators i LOVE args! 
 
 ִֶָ𓂃 ࣪˖ ִֶָ🐇་༘࿐.
 
@@ -36,6 +36,5 @@ i text like a drunk person sometimes
 
 ＤＮＩ ! 
 basic dni list, sark lovers (idc if its prime or og i hate both) , Boundary breakers , under 15.
-
 
 
