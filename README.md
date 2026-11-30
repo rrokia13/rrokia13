@@ -11,6 +11,7 @@ I LOVE YOU [Ashie](https://github.com/IamwhatIhate)
 [Jay](https://github.com/JaysonCalix)
 [Solar](https://github.com/Birdooso)
 
+[image](https://photos.app.goo.gl/biZ3eTr4A3fJ6kwS6)
 ִֶָ. ..𓂃 ࣪ ִֶָ🪽་༘࿐. 
 
 ＦＡＮＤＯＭＳ ! 
