@@ -35,7 +35,7 @@ i text like a drunk person sometimes
 ✦•┈๑⋅⋯ ⋯⋅๑┈•✦.
 
 ＤＮＩ ! 
-basic dni list, sark lovers (idc if its prime or og i hate both) , Boundary breakers.
+basic dni list, sark lovers (idc if its prime or og i hate both) , Boundary breakers , under 15.
 
 
 
