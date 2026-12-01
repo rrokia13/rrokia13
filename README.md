@@ -1,6 +1,9 @@
 I LOVE YOU [Ashie](https://github.com/IamwhatIhate)
-💙♡ ! . CHUDS THAT MAKE MY LIFE BETTER BEWARE: !!!!! 
-[draco](https://github.com/Draco-Marco?tab=following) 
+💙♡ ! . 
+
+My AMAZING AND CHUDLY SIS ! [Draco](https://github.com/Draco-Marco?) .
+
+CHUDS THAT MAKE MY LIFE BETTER BEWARE: !!!!! 
 [Cherrie](https://github.com/CherrieJam)
 [Star](https://github.com/CosmeticStar)
 [Lazi](https://github.com/lazikoly)
