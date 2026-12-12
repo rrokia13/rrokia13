@@ -17,7 +17,7 @@ CHUDS THAT MAKE MY LIFE BETTER BEWARE: !!!!!
 ִֶָ. ..𓂃 ࣪ ִֶָ🪽་༘࿐. 
 
 ＦＡＮＤＯＭＳ ! 
-current mains are MCYT › SONIC.EXE › SONIC / i also like CRK and genshin impact tho i haven't played both in a while
+current mains are MCYT › SONIC.EXE › SONIC / i also like genshin impact tho i haven't played it in a while
 
 𓆝 𓆟 𓆞 𓆝 𓆟.
 
