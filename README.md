@@ -11,7 +11,7 @@ Close ♡ :
 [Mark](https://github.com/mymetamy)
 [Majin](https://github.com/HEDGYMAJIN)
 [Solar](https://github.com/Birdooso)
-
+[Lu](https://github.com/LanolinKisser)
 
 ִֶָ. ..𓂃 ࣪ ִֶָ🪽་༘࿐. 
 
