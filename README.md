@@ -1,18 +1,17 @@
 I LOVE YOU [Ashie](https://github.com/IamwhatIhate)
 💙♡ ! . 
 
-My AMAZING AND CHUDLY SIS ! [Draco](https://github.com/Draco-Marco?) .
+My amazing and precious sis ! [Draco](https://github.com/Draco-Marco?) ♥
 
-CHUDS THAT MAKE MY LIFE BETTER BEWARE: !!!!! 
+Close ♡ : 
 [Cherrie](https://github.com/CherrieJam)
 [Star](https://github.com/CosmeticStar)
-[Lazi](https://github.com/lazikoly)
 [Deso](https://github.com/DesolateMeadow)
 [Rumia](https://github.com/forgedshadows)
 [Mark](https://github.com/mymetamy)
 [Majin](https://github.com/HEDGYMAJIN)
-[Jay](https://github.com/JaysonCalix)
 [Solar](https://github.com/Birdooso)
+
 
 ִֶָ. ..𓂃 ࣪ ִֶָ🪽་༘࿐. 
 
