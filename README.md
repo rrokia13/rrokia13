@@ -3,7 +3,7 @@ I LOVE YOU [Ashie](https://github.com/IamwhatIhate)
 
 My amazing and precious sis ! [Draco](https://github.com/Draco-Marco?) ♥
 
-Close ♡ : 
+Close / comf ♡ : 
 [Cherrie](https://github.com/CherrieJam)
 [Star](https://github.com/CosmeticStar)
 [Deso](https://github.com/DesolateMeadow)
@@ -12,7 +12,7 @@ Close ♡ :
 [Majin](https://github.com/HEDGYMAJIN)
 [Solar](https://github.com/Birdooso)
 [Lu](https://github.com/LanolinKisser)
-
+[Redglove](https://github.com/RedGloved)
 ִֶָ. ..𓂃 ࣪ ִֶָ🪽་༘࿐. 
 
 ＦＡＮＤＯＭＳ ! 
