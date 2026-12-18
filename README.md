@@ -19,19 +19,17 @@ Close / comf ♡ :
 
 ִֶָ. ..𓂃 ࣪ ִֶָ🪽་༘࿐. 
 
-ＦＡＮＤＯＭＳ ! 
-current mains are MCYT › SONIC.EXE › SONIC / i also like genshin impact tho i haven't played it in a while
+THIS GITHUB IS STILL A WIP!! I'll make something worth looking at latsr..
 
 𓆝 𓆟 𓆞 𓆝 𓆟.
 
-WIP FOR NOMINATIONS OKK
+ＦＡＮＤＯＭＳ ! 
+current mains are MCYT › SONIC.EXE › SONIC / i also like genshin impact tho i haven't played it in a while
 
 ִֶָ𓂃 ࣪˖ ִֶָ🐇་༘࿐.
 
 ＢＹＩ ! 
 i tend to have bad moodswings sometimes or just stop talking at all its NOT because I'm mad at you!! I'm an extremely confrontational person if i feel mad or upset ill talk to you immediately. 
-I'm extremely brainrotted i will make 500 tiktok references in a minute be ready also 
-i text like a drunk person sometimes
 
 ✦•┈๑⋅⋯ ⋯⋅๑┈•✦.
 
