@@ -24,12 +24,7 @@ current mains are MCYT › SONIC.EXE › SONIC / i also like genshin impact tho 
 
 𓆝 𓆟 𓆞 𓆝 𓆟.
 
-ＦＡＶ ＣＨＡＲＡＣＴＥＲＳ ! 
-FROM STH: Amy rose / Sally / kitsunami / any amy variant from the comics / jewel and others! and i love all ships idrc.
-
-FROM EXE: Faker / poison / sink / and many others (I DO NOT SUPPORT MICHI)-
-
-FROM MCYT: Eggchan / flamefrags / squiddo / wifies / zachobuilds / lomedy / and any other arg creators i LOVE args! 
+WIP FOR NOMINATIONS OKK
 
 ִֶָ𓂃 ࣪˖ ִֶָ🐇་༘࿐.
 
