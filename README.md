@@ -34,6 +34,6 @@ i tend to have bad moodswings sometimes or just stop talking at all its NOT beca
 ✦•┈๑⋅⋯ ⋯⋅๑┈•✦.
 
 ＤＮＩ ! 
-basic dni list, sark lovers (idc if its prime or og i hate both) , Boundary breakers , under 15.
+basic dni list, sark lovers (idc if its prime or og i hate both) , Boundary breakers , under 15. Raisu
 
 
