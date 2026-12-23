@@ -17,7 +17,7 @@ Close / comf ♡ :
 [Zephyr](https://github.com/hottopicxz)
 
 
-<img src="RDT_20260331_1615449067190330599342608.gif" width="100">
+<img src="RDT_20260331_1615449067190330599342608.gif" width="100">        <---- me btw
 
 
 ִֶָ. ..𓂃 ࣪ ִֶָ🪽་༘࿐. 
