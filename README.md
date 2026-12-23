@@ -13,7 +13,7 @@ Close / comf ♡ :
 [Solar](https://github.com/Birdooso)
 [Lu](https://github.com/LanolinKisser)
 [Redglove](https://github.com/RedGloved)
-[pudding](https://github.com/Stars4Nights0)
+
 [Zephyr](https://github.com/hottopicxz)
 
 
